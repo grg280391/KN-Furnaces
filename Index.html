@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My First Web Page</title>
+  <style>
+    body{font-family:system-ui,Arial,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}
+    a,button{cursor:pointer}
+    iframe{border:0;border-radius:12px}
+  </style>
+</head>
+<body>
+  <h1>Welcome 👋</h1>
+  <p>This is my page. It has a link, an embed, and a redirect button.</p>
+
+  <h2>Link</h2>
+  <p><a href="https://example.com" target="_blank" rel="noopener">Open example.com in a new tab</a></p>
+
+  <h2>Embed (YouTube)</h2>
+  <p>Replace VIDEO_ID with a real ID.</p>
+  <iframe width="100%" height="360"
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="YouTube embed" allowfullscreen loading="lazy"></iframe>
+
+  <h2>Redirect Button</h2>
+  <button id="go">Go to example.com</button>
+
+  <script>
+    document.getElementById('go').addEventListener('click', () => {
+      window.location.href = 'https://example.com';
+    });
+  </script>
+</body>
+</html>
